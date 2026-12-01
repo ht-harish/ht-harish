@@ -29,4 +29,10 @@ Tools: Git, Linux, VS Code
 - [GitHub](https://github.com/ht-harish)
 - [LinkedIn](https://www.linkedin.com/in/harish-thirulogasampath-7891b5278/)
 
+ 📚 Publications
 
+- Multi-level cognitive control and terrain adaptive quadruped robot simulation in MATLAB 
+  Published in EPJ Web of Conferences – RIACT 2026.  
+  Research on hierarchical control of a quadruped robot using MATLAB, incorporating Microscopic, Mesoscopic and Macroscopic brain layers.
+
+  [Read Publication](https://www.epj-conferences.org/articles/epjconf/abs/2026/23/epjconf_riact2026_01007/epjconf_riact2026_01007.html)
